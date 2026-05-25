@@ -1,0 +1,10 @@
+pandas
+requests
+beautifulsoup4
+openpyxl
+python-dotenv
+lxml
+google-genai
+openai
+pydantic
+pypdf
